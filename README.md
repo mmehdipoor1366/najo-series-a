@@ -1,69 +1,83 @@
 # ساعت خودکار ناژو — سری A
 
-اولین محصول برند **eau**؛ نسخهٔ ۱، رایگان برای Windows 10 و Windows 11.
+اولین محصول برند **eau**؛ نسخهٔ **۱٫۱**، رایگان برای Windows 10 و Windows 11.
 
-در بعضی نرم‌افزارها، ساعت و منطقهٔ زمانی دستگاه باید با کشور آی‌پی هماهنگ باشد. ناژو برای کاهش خطاهای تنظیم دستی و اختلال‌ها یا خسارت‌های احتمالی ناشی از فراموش‌کردن این تنظیم ساخته شده است.
+در بعضی نرم‌افزارها، ساعت و منطقهٔ زمانی دستگاه باید با کشور آی‌پی عمومی هماهنگ باشند. ناژو برای کاهش خطاهای تنظیم دستی و اختلال‌های ناشی از فراموش‌کردن این تنظیم ساخته شده است.
 
 ## دانلود
 
-**[دانلود مستقیم ساعت خودکار ناژو — نسخهٔ ۱](https://github.com/mmehdipoor1366/najo-series-a/releases/latest/download/Najo-Series-A.zip)**
+**[دانلود مستقیم آخرین نسخه](https://github.com/mmehdipoor1366/najo-series-a/releases/latest/download/Najo-Series-A.zip)**
 
-تنها فایل دانلودی انتشار، بستهٔ `Najo-Series-A.zip` است.
+فایل دانلودی هر انتشار، بستهٔ `Najo-Series-A.zip` است. جزئیات هر نسخه و آمار دانلود فایل‌ها در [صفحهٔ Releases](https://github.com/mmehdipoor1366/najo-series-a/releases) قرار دارد.
 
-## روش نصب
+## نصب
 
-1. فایل ZIP را کامل Extract کنید؛ برنامه را از داخل خود ZIP اجرا نکنید.
+1. فایل ZIP را کامل Extract کنید؛ برنامه را از داخل ZIP اجرا نکنید.
 2. فایل `SETUP-NAJO-Series-A.cmd` را اجرا کنید.
 3. درخواست دسترسی مدیر ویندوز را تأیید کنید.
 4. میان‌بر «ساعت خودکار ناژو» روی دسکتاپ ساخته می‌شود و پایش خودکار شروع می‌شود.
 
-## عملکرد
+## قابلیت‌ها
 
-- هنگام تشخیص VPN: کشور آی‌پی بررسی می‌شود، ساعت و منطقهٔ زمانی ویندوز تنظیم می‌شوند و Location خاموش می‌شود.
-- پس از قطع VPN: Location روشن و تنظیم خودکار منطقهٔ زمانی ویندوز فعال می‌شود.
-- برنامه هنگام ورود به ویندوز اجرا می‌شود و وضعیت آن از طریق آیکون برنامه قابل مشاهده است.
-- برای حذف، فایل `Uninstall-Najo.cmd` داخل بسته را اجرا کنید.
+- بررسی هم‌زمان IP از چند سرویس مستقل HTTPS و تأیید نتیجه با حداقل دو منبع.
+- سنجش جداگانهٔ درصد و ثبات IPv4 و IPv6، بدون حذف درصد تأییدشده به‌دلیل تک‌منبعی‌بودن آدرس دیگر.
+- حفظ آخرین نتیجهٔ تأییدشده هنگام خطای موقت و نمایش صریح وضعیت تلاش مجدد.
+- هنگام اتصال VPN: اعمال ساعت و منطقهٔ زمانی متناسب با IP و خاموش‌کردن Location.
+- هنگام قطع VPN: روشن‌کردن Location و فعال‌کردن تشخیص خودکار منطقهٔ زمانی ویندوز.
+- تشخیص محلی کشور، شهر تقریبی ثبت‌شده برای IP و منطقهٔ زمانی، همراه با نقشهٔ تقریبی شهر.
+- اجرای خودکار هنگام ورود به ویندوز و دسترسی به برنامه از طریق آیکون آن.
 
-## سازگاری و حریم خصوصی
+## حریم خصوصی و سازگاری
 
-- PowerShell 5.1 یا جدیدتر، اتصال اینترنت و دسترسی مدیر هنگام نصب لازم است.
-- این نسخه با پروکسی سیستم Karing آزمایش شده است؛ سازگاری با همهٔ VPNها یا همهٔ نرم‌افزارها تضمین نمی‌شود. ابتدا روی سیستم خود آزمایش کنید.
-- برای تشخیص کشور و منطقهٔ زمانی، آی‌پی عمومی دستگاه به `ipwho.is` و در صورت خطا به `ipinfo.io` ارسال می‌شود.
-- برنامه تنظیمات ساعت، منطقهٔ زمانی و Location ویندوز را تغییر می‌دهد؛ پیش از نصب این مورد را بپذیرید.
-- بسته با Windows Defender بررسی شده و تست‌های سلامت نصب و رابط را گذرانده است؛ اما فایل نصب امضای دیجیتال ندارد و ویندوز ممکن است هشدار ناشناس‌بودن ناشر را نمایش دهد.
+- PowerShell 5.1 یا جدیدتر، اینترنت و دسترسی مدیر هنگام نصب لازم است.
+- IP عمومی برای سرویس‌های مستقل تشخیص IP ارسال می‌شود. کشور، شهر و منطقهٔ زمانی سپس به‌صورت محلی تعیین می‌شوند و IP برای این مرحله به سرویس موقعیت‌یاب وب ارسال نمی‌شود.
+- تاریخچهٔ پایداری فقط هش SHA-256 آی‌پی را ذخیره می‌کند؛ رابط فقط IP پنهان‌شده را نمایش می‌دهد.
+- ابزار اختیاری Google Flow تضمین دسترسی حساب یا عبور از محدودیت‌های سرویس نیست.
+- این نسخه با Karing و Windows فعلی آزمایش شده است؛ سازگاری با همهٔ VPNها یا نرم‌افزارها تضمین نمی‌شود.
+- ناژو ساعت، منطقهٔ زمانی و Location ویندوز را تغییر می‌دهد. نصب‌کننده امضای دیجیتال ندارد و ویندوز ممکن است هشدار ناشناس‌بودن ناشر را نمایش دهد.
+- بستهٔ نسخهٔ ۱٫۱ با Windows Defender بررسی شده و تست واقعی ۱۲ مشاهدهٔ مستقل IP را گذرانده است.
+
+SHA-256 نسخهٔ ۱٫۱: `b08454e53c3ed9a041942e4b268448a26ee064ef34a40d87adac8e95ddea27b1`
 
 ---
 
 # Najo Automatic Time — Series A
 
-The first product from **eau**; Version 1 is free for Windows 10 and Windows 11.
+The first product from **eau**; **v1.1.0** is free for Windows 10 and Windows 11.
 
-Some applications require the device clock and time zone to match the country of the public IP address. Najo helps reduce manual configuration mistakes and potential errors, disruptions, or financial losses caused by forgetting these settings.
+Some applications require the device clock and time zone to match the country of the public IP address. Najo helps reduce manual configuration mistakes and disruptions caused by forgotten settings.
 
 ## Download
 
-**[Download Najo Automatic Time — Version 1](https://github.com/mmehdipoor1366/najo-series-a/releases/latest/download/Najo-Series-A.zip)**
+**[Download the latest version directly](https://github.com/mmehdipoor1366/najo-series-a/releases/latest/download/Najo-Series-A.zip)**
 
-The only downloadable release file is `Najo-Series-A.zip`.
+Each release provides `Najo-Series-A.zip`. See [Releases](https://github.com/mmehdipoor1366/najo-series-a/releases) for release notes and per-file download counts.
 
 ## Installation
 
-1. Extract the ZIP file completely; do not run the application from inside the ZIP archive.
+1. Extract the ZIP completely; do not run the app from inside the archive.
 2. Run `SETUP-NAJO-Series-A.cmd`.
 3. Approve the Windows administrator prompt.
-4. A “ساعت خودکار ناژو” shortcut will appear on the desktop and background monitoring will start.
+4. The “ساعت خودکار ناژو” desktop shortcut is created and background monitoring starts.
 
-## How it works
+## Features
 
-- When a supported VPN connection is detected, Najo checks the country of the public IP address, sets the Windows clock and time zone accordingly, and turns off Location.
-- When the VPN is disconnected, Location is turned on and automatic Windows time-zone detection is enabled.
-- Najo starts when you sign in to Windows, and its status can be viewed through the application icon.
-- To remove it, run `Uninstall-Najo.cmd` included in the package.
+- Concurrent public-IP checks through independent HTTPS services, with at least two matching sources required.
+- Separate IPv4 and IPv6 stability percentages; a single-source secondary address does not erase a confirmed result.
+- The last confirmed measurement is preserved during temporary network errors and explicitly marked as retrying.
+- VPN On applies the IP-derived clock/time zone and turns Location off.
+- VPN Off restores Location and automatic Windows time-zone detection.
+- Local country, approximate registered-IP city and time-zone lookup, plus an approximate city map.
+- Automatic startup at sign-in and easy access through the application icon.
 
-## Compatibility and privacy
+## Privacy and compatibility
 
-- PowerShell 5.1 or later, an internet connection, and administrator access during installation are required.
-- This version has been tested with the Karing system proxy. Compatibility with every VPN or application is not guaranteed; test it on your own system first.
-- To determine the country and time zone, the device's public IP address is sent to `ipwho.is`, or to `ipinfo.io` if the first provider fails.
-- Najo changes Windows clock, time-zone, and Location settings. Install it only if you accept these changes.
-- The package has passed Windows Defender scanning and installation/UI health checks. The installer is not digitally signed, so Windows may display an “Unknown publisher” warning.
+- PowerShell 5.1 or later, internet access and administrator approval during installation are required.
+- The public IP is sent to independent IP-echo services. Country, city and time-zone resolution then run locally; the IP is not sent to a web geolocation API for this stage.
+- Stability history stores only SHA-256 hashes of IP addresses, and the UI displays masked addresses only.
+- The optional Google Flow helper does not guarantee account access or bypass service restrictions.
+- Tested with Karing on the current Windows system; compatibility with every VPN or application is not guaranteed.
+- Najo changes Windows clock, time-zone and Location settings. The installer is not digitally signed, so Windows may show an “Unknown publisher” warning.
+- The v1.1.0 package passed Windows Defender scanning and a real twelve-observation independent-IP test.
+
+v1.1.0 SHA-256: `b08454e53c3ed9a041942e4b268448a26ee064ef34a40d87adac8e95ddea27b1`
