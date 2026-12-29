@@ -1,6 +1,6 @@
 # ساعت خودکار ناژو — سری A
 
-اولین محصول برند **eau**؛ نسخهٔ **۱٫۱**، رایگان برای Windows 10 و Windows 11.
+اولین محصول برند **eau**؛ نسخهٔ **۱٫۱٫۱**، رایگان برای Windows 10 و Windows 11.
 
 در بعضی نرم‌افزارها، ساعت و منطقهٔ زمانی دستگاه باید با کشور آی‌پی عمومی هماهنگ باشند. ناژو برای کاهش خطاهای تنظیم دستی و اختلال‌های ناشی از فراموش‌کردن این تنظیم ساخته شده است.
 
@@ -22,6 +22,7 @@
 - بررسی هم‌زمان IP از چند سرویس مستقل HTTPS و تأیید نتیجه با حداقل دو منبع.
 - سنجش جداگانهٔ درصد و ثبات IPv4 و IPv6، بدون حذف درصد تأییدشده به‌دلیل تک‌منبعی‌بودن آدرس دیگر.
 - حفظ آخرین نتیجهٔ تأییدشده هنگام خطای موقت و نمایش صریح وضعیت تلاش مجدد.
+- حفظ تاریخچهٔ پایداری و موقعیت آفلاین هنگام ارتقا، با کنترل هش و راه‌اندازی مجدد پنجرهٔ باز.
 - هنگام اتصال VPN: اعمال ساعت و منطقهٔ زمانی متناسب با IP و خاموش‌کردن Location.
 - هنگام قطع VPN: روشن‌کردن Location و فعال‌کردن تشخیص خودکار منطقهٔ زمانی ویندوز.
 - تشخیص محلی کشور، شهر تقریبی ثبت‌شده برای IP و منطقهٔ زمانی، همراه با نقشهٔ تقریبی شهر.
@@ -35,15 +36,15 @@
 - ابزار اختیاری Google Flow تضمین دسترسی حساب یا عبور از محدودیت‌های سرویس نیست.
 - این نسخه با Karing و Windows فعلی آزمایش شده است؛ سازگاری با همهٔ VPNها یا نرم‌افزارها تضمین نمی‌شود.
 - ناژو ساعت، منطقهٔ زمانی و Location ویندوز را تغییر می‌دهد. نصب‌کننده امضای دیجیتال ندارد و ویندوز ممکن است هشدار ناشناس‌بودن ناشر را نمایش دهد.
-- بستهٔ نسخهٔ ۱٫۱ با Windows Defender بررسی شده و تست واقعی ۱۲ مشاهدهٔ مستقل IP را گذرانده است.
+- بستهٔ نسخهٔ ۱٫۱٫۱ با Windows Defender بررسی شده و تست واقعی ۱۲ مشاهدهٔ مستقل IP را گذرانده است.
 
-SHA-256 نسخهٔ ۱٫۱: `b08454e53c3ed9a041942e4b268448a26ee064ef34a40d87adac8e95ddea27b1`
+SHA-256 نسخهٔ ۱٫۱٫۱: `8cf9e70c5fe64c24a37cf0a2f3ba20a0bfb4325b1a39b5a46a5dc3d31cb21ddd`
 
 ---
 
 # Najo Automatic Time — Series A
 
-The first product from **eau**; **v1.1.0** is free for Windows 10 and Windows 11.
+The first product from **eau**; **v1.1.1** is free for Windows 10 and Windows 11.
 
 Some applications require the device clock and time zone to match the country of the public IP address. Najo helps reduce manual configuration mistakes and disruptions caused by forgotten settings.
 
@@ -65,6 +66,7 @@ Each release provides `Najo-Series-A.zip`. See [Releases](https://github.com/mme
 - Concurrent public-IP checks through independent HTTPS services, with at least two matching sources required.
 - Separate IPv4 and IPv6 stability percentages; a single-source secondary address does not erase a confirmed result.
 - The last confirmed measurement is preserved during temporary network errors and explicitly marked as retrying.
+- Upgrades preserve stability history and offline location, verify history hashes and restart an open application window.
 - VPN On applies the IP-derived clock/time zone and turns Location off.
 - VPN Off restores Location and automatic Windows time-zone detection.
 - Local country, approximate registered-IP city and time-zone lookup, plus an approximate city map.
@@ -78,6 +80,6 @@ Each release provides `Najo-Series-A.zip`. See [Releases](https://github.com/mme
 - The optional Google Flow helper does not guarantee account access or bypass service restrictions.
 - Tested with Karing on the current Windows system; compatibility with every VPN or application is not guaranteed.
 - Najo changes Windows clock, time-zone and Location settings. The installer is not digitally signed, so Windows may show an “Unknown publisher” warning.
-- The v1.1.0 package passed Windows Defender scanning and a real twelve-observation independent-IP test.
+- The v1.1.1 package passed Windows Defender scanning and a real twelve-observation independent-IP test.
 
-v1.1.0 SHA-256: `b08454e53c3ed9a041942e4b268448a26ee064ef34a40d87adac8e95ddea27b1`
+v1.1.1 SHA-256: `8cf9e70c5fe64c24a37cf0a2f3ba20a0bfb4325b1a39b5a46a5dc3d31cb21ddd`
